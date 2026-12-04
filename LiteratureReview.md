@@ -1,4 +1,6 @@
-# Literature Map
+# Literature Review
+
+## Literature Map
 
 ```mermaid
 flowchart TD
@@ -15,7 +17,4 @@ flowchart TD
     D --> D1[Encryption]
     D --> D2[Authentication]
     D --> D3[Intrusion Detection]
-    B --> E[Research Gaps]
-    C --> E
-    D --> E
-```
+```git add LiteratureReview.md
